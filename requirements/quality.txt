@@ -26,7 +26,7 @@ attrs==26.1.0
     #   -r requirements/test.txt
     #   jsonschema
     #   referencing
-cachetools==8.0.2
+cachetools==8.0.4
     # via
     #   -r requirements/test.txt
     #   tox
@@ -51,7 +51,7 @@ chardet==7.7.0
     # via
     #   -r requirements/test.txt
     #   diff-cover
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -75,7 +75,7 @@ colorama==0.4.6
     # via
     #   -r requirements/test.txt
     #   tox
-coverage[toml]==7.17.4
+coverage[toml]==7.18.0
     # via
     #   -r requirements/test.txt
     #   pytest-cov
@@ -86,7 +86,7 @@ cryptography==50.0.2
     #   pyjwt
 ddt==1.7.2
     # via -r requirements/test.txt
-diff-cover==11.0.4
+diff-cover==11.0.5
     # via -r requirements/test.txt
 dill==0.4.1
     # via
@@ -201,7 +201,7 @@ faker==40.63.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.3.0
+filelock==4.3.2
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -267,7 +267,7 @@ mysqlclient==2.3.2
     #   -c requirements/common_constraints.txt
     #   -r requirements/base.txt
     #   -r requirements/test.txt
-packaging==26.3
+packaging==26.4
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -287,7 +287,7 @@ path-py==12.5.0
     #   -r requirements/test.txt
 pep8==1.7.1
     # via -r requirements/test.txt
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -333,7 +333,7 @@ pyjwt[crypto]==2.15.1
     #   -r requirements/test.txt
     #   drf-jwt
     #   edx-drf-extensions
-pylint==4.1.4
+pylint==4.1.5
     # via
     #   -r requirements/quality.in
     #   -r requirements/test.txt
@@ -349,7 +349,7 @@ pylint-plugin-utils==0.9.0
     # via
     #   pylint-celery
     #   pylint-django
-pymongo==4.20.1
+pymongo==4.20.2
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -377,7 +377,7 @@ python-dateutil==4.0.0
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   elasticsearch-dsl
-python-discovery==1.9.6
+python-discovery==1.9.8
     # via
     #   -r requirements/test.txt
     #   tox
@@ -445,12 +445,12 @@ tomli-w==1.2.0
     # via
     #   -r requirements/test.txt
     #   tox
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.67.15
+tox==4.67.17
     # via -r requirements/test.txt
 typing-extensions==4.16.0
     # via
@@ -483,7 +483,7 @@ urllib3==1.26.20
     #   -r requirements/test.txt
     #   elasticsearch
     #   requests
-virtualenv==21.15.12
+virtualenv==21.15.14
     # via
     #   -r requirements/test.txt
     #   tox

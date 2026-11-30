@@ -24,7 +24,7 @@ cffi==2.1.1
     # via
     #   cryptography
     #   pynacl
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via edx-django-utils
@@ -110,7 +110,7 @@ mysqlclient==2.3.2
     # via
     #   -c requirements/common_constraints.txt
     #   -r requirements/base.in
-packaging==26.3
+packaging==26.4
     # via django-nine
 path==17.1.1
     # via path-py
@@ -129,7 +129,7 @@ pyjwt[crypto]==2.15.1
     #   -r requirements/base.in
     #   drf-jwt
     #   edx-drf-extensions
-pymongo==4.20.1
+pymongo==4.20.2
     # via edx-opaque-keys
 pynacl==1.6.2
     # via edx-django-utils
