@@ -28,9 +28,9 @@ charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via edx-django-utils
-cryptography==50.0.2
+cryptography==51.0.1
     # via pyjwt
-django==5.2.19
+django==5.2.20
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.in
@@ -96,9 +96,9 @@ elasticsearch-dsl==7.4.1
     #   django-elasticsearch-dsl-drf
 gunicorn==27.0.1
     # via -r requirements/base.in
-idna==3.20
+idna==3.21
     # via requests
-inflection==0.5.1
+inflection==0.6.1
     # via drf-spectacular
 jsonschema==4.26.0
     # via drf-spectacular

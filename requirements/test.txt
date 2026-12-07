@@ -13,7 +13,7 @@ asgiref==3.13.0
     #   -r requirements/base.txt
     #   django
     #   django-cors-headers
-astroid==4.3.4
+astroid==4.4.0
     # via
     #   -r requirements/test.in
     #   pylint
@@ -22,7 +22,7 @@ attrs==26.1.0
     #   -r requirements/base.txt
     #   jsonschema
     #   referencing
-cachetools==8.0.4
+cachetools==8.0.5
     # via tox
 camel-converter[pydantic]==6.0.2
     # via
@@ -57,13 +57,13 @@ coverage[toml]==7.18.0
     # via
     #   -r requirements/test.in
     #   pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements/base.txt
     #   pyjwt
 ddt==1.7.2
     # via -r requirements/test.in
-diff-cover==11.0.5
+diff-cover==12.0.0
     # via -r requirements/test.in
 dill==0.4.1
     # via pylint
@@ -145,20 +145,20 @@ elasticsearch-dsl==7.4.1
     #   django-elasticsearch-dsl-drf
 factory-boy==3.3.3
     # via -r requirements/test.in
-faker==40.63.0
+faker==40.69.0
     # via factory-boy
-filelock==4.3.2
+filelock==4.3.3
     # via
     #   python-discovery
     #   tox
     #   virtualenv
 gunicorn==27.0.1
     # via -r requirements/base.txt
-idna==3.20
+idna==3.21
     # via
     #   -r requirements/base.txt
     #   requests
-inflection==0.5.1
+inflection==0.6.1
     # via
     #   -r requirements/base.txt
     #   drf-spectacular
@@ -254,7 +254,7 @@ pynacl==1.6.2
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
-pyproject-api==1.12.6
+pyproject-api==1.12.7
     # via tox
 pytest==9.2.0
     # via
@@ -269,7 +269,7 @@ python-dateutil==4.0.0
     # via
     #   -r requirements/base.txt
     #   elasticsearch-dsl
-python-discovery==1.9.8
+python-discovery==1.9.10
     # via
     #   tox
     #   virtualenv
@@ -323,7 +323,7 @@ tomli-w==1.2.0
     # via tox
 tomlkit==0.15.3
     # via pylint
-tox==4.67.17
+tox==4.67.21
     # via -r requirements/test.in
 typing-extensions==4.16.0
     # via
@@ -351,7 +351,7 @@ urllib3==1.26.20
     #   -r requirements/base.txt
     #   elasticsearch
     #   requests
-virtualenv==21.15.14
+virtualenv==21.16.0
     # via tox
 
 # The following packages are considered to be unsafe in a requirements file:
