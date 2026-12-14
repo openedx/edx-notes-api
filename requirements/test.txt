@@ -13,7 +13,7 @@ asgiref==3.13.0
     #   -r requirements/base.txt
     #   django
     #   django-cors-headers
-astroid==4.4.0
+astroid==4.4.1
     # via
     #   -r requirements/test.in
     #   pylint
@@ -67,7 +67,7 @@ diff-cover==12.0.0
     # via -r requirements/test.in
 dill==0.4.1
     # via pylint
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
     # via
     #   -c requirements/constraints.txt
@@ -98,7 +98,7 @@ django-nine==0.2.7
     # via
     #   -r requirements/base.txt
     #   django-elasticsearch-dsl-drf
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
@@ -128,7 +128,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
 edx-drf-extensions==10.11.0
     # via -r requirements/base.txt
-edx-opaque-keys==5.0.0
+edx-opaque-keys==5.0.1
     # via
     #   -r requirements/base.txt
     #   edx-drf-extensions
@@ -147,14 +147,14 @@ factory-boy==3.3.3
     # via -r requirements/test.in
 faker==40.69.0
     # via factory-boy
-filelock==4.3.3
+filelock==4.5.3
     # via
     #   python-discovery
     #   tox
     #   virtualenv
 gunicorn==27.0.1
     # via -r requirements/base.txt
-idna==3.21
+idna==3.22
     # via
     #   -r requirements/base.txt
     #   requests
@@ -208,7 +208,7 @@ path-py==12.5.0
     # via -r requirements/base.txt
 pep8==1.7.1
     # via -r requirements/test.in
-platformdirs==4.14.9
+platformdirs==4.14.10
     # via
     #   pylint
     #   tox
@@ -244,9 +244,9 @@ pyjwt[crypto]==2.15.1
     #   -r requirements/base.txt
     #   drf-jwt
     #   edx-drf-extensions
-pylint==4.1.5
+pylint==4.2.0
     # via -r requirements/test.in
-pymongo==4.20.2
+pymongo==4.20.3
     # via
     #   -r requirements/base.txt
     #   edx-opaque-keys
@@ -254,7 +254,7 @@ pynacl==1.6.2
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
-pyproject-api==1.12.7
+pyproject-api==1.14.0
     # via tox
 pytest==9.2.0
     # via
@@ -269,11 +269,11 @@ python-dateutil==4.0.0
     # via
     #   -r requirements/base.txt
     #   elasticsearch-dsl
-python-discovery==1.9.10
+python-discovery==1.9.12
     # via
     #   tox
     #   virtualenv
-python-slugify==9.2.0
+python-slugify==9.2.1
     # via code-annotations
 pyyaml==6.0.4
     # via
@@ -323,7 +323,7 @@ tomli-w==1.2.0
     # via tox
 tomlkit==0.15.3
     # via pylint
-tox==4.67.21
+tox==4.68.4
     # via -r requirements/test.in
 typing-extensions==4.16.0
     # via
@@ -351,7 +351,7 @@ urllib3==1.26.20
     #   -r requirements/base.txt
     #   elasticsearch
     #   requests
-virtualenv==21.16.0
+virtualenv==21.17.5
     # via tox
 
 # The following packages are considered to be unsafe in a requirements file:
