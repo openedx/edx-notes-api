@@ -139,7 +139,7 @@ DATABASES = {
         'NAME': 'edx_notes_api',
         'OPTIONS': {'connect_timeout': 10},
         'PASSWORD': 'secret',
-        'PORT': 3306,
+        'PORT': '3306',
         'USER': 'notes001',
     }
 }

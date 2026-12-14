@@ -24,7 +24,7 @@ DATABASES = {
         'USER': os.environ.get('DB_USER', 'notes001'),
         'PASSWORD': os.environ.get('DB_PASSWORD', 'password'),
         'HOST': os.environ.get('DB_HOST', 'edx.devstack.mysql'),
-        'PORT': os.environ.get('DB_PORT', 3306),
+        'PORT': os.environ.get('DB_PORT', '3306'),
         'CONN_MAX_AGE': 60,
     }
 }
