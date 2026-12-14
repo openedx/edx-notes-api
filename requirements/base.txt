@@ -56,7 +56,7 @@ django-elasticsearch-dsl-drf==0.22.5
     # via -r requirements/base.in
 django-nine==0.2.7
     # via django-elasticsearch-dsl-drf
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   edx-django-utils
     #   edx-drf-extensions
@@ -81,7 +81,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
 edx-drf-extensions==10.11.0
     # via -r requirements/base.in
-edx-opaque-keys==5.0.0
+edx-opaque-keys==5.0.1
     # via edx-drf-extensions
 elasticsearch==7.13.4
     # via
@@ -96,7 +96,7 @@ elasticsearch-dsl==7.4.1
     #   django-elasticsearch-dsl-drf
 gunicorn==27.0.1
     # via -r requirements/base.in
-idna==3.21
+idna==3.22
     # via requests
 inflection==0.6.1
     # via drf-spectacular
@@ -129,7 +129,7 @@ pyjwt[crypto]==2.15.1
     #   -r requirements/base.in
     #   drf-jwt
     #   edx-drf-extensions
-pymongo==4.20.2
+pymongo==4.20.3
     # via edx-opaque-keys
 pynacl==1.6.2
     # via edx-django-utils

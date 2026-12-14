@@ -15,7 +15,7 @@ asgiref==3.13.0
     #   -r requirements/test.txt
     #   django
     #   django-cors-headers
-astroid==4.4.0
+astroid==4.4.1
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -92,7 +92,7 @@ dill==0.4.1
     # via
     #   -r requirements/test.txt
     #   pylint
-distlib==0.4.4
+distlib==0.4.5
     # via
     #   -r requirements/test.txt
     #   virtualenv
@@ -134,7 +134,7 @@ django-nine==0.2.7
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   django-elasticsearch-dsl-drf
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -177,7 +177,7 @@ edx-drf-extensions==10.11.0
     #   -r requirements/test.txt
 edx-lint==6.3.1
     # via -r requirements/quality.in
-edx-opaque-keys==5.0.0
+edx-opaque-keys==5.0.1
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -201,7 +201,7 @@ faker==40.69.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.3.3
+filelock==4.5.3
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -211,7 +211,7 @@ gunicorn==27.0.1
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
-idna==3.21
+idna==3.22
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -287,7 +287,7 @@ path-py==12.5.0
     #   -r requirements/test.txt
 pep8==1.7.1
     # via -r requirements/test.txt
-platformdirs==4.14.9
+platformdirs==4.14.10
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -333,7 +333,7 @@ pyjwt[crypto]==2.15.1
     #   -r requirements/test.txt
     #   drf-jwt
     #   edx-drf-extensions
-pylint==4.1.5
+pylint==4.2.0
     # via
     #   -r requirements/quality.in
     #   -r requirements/test.txt
@@ -349,7 +349,7 @@ pylint-plugin-utils==0.9.0
     # via
     #   pylint-celery
     #   pylint-django
-pymongo==4.20.2
+pymongo==4.20.3
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -359,7 +359,7 @@ pynacl==1.6.2
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   edx-django-utils
-pyproject-api==1.12.7
+pyproject-api==1.14.0
     # via
     #   -r requirements/test.txt
     #   tox
@@ -377,12 +377,12 @@ python-dateutil==4.0.0
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   elasticsearch-dsl
-python-discovery==1.9.10
+python-discovery==1.9.12
     # via
     #   -r requirements/test.txt
     #   tox
     #   virtualenv
-python-slugify==9.2.0
+python-slugify==9.2.1
     # via
     #   -r requirements/test.txt
     #   code-annotations
@@ -450,7 +450,7 @@ tomlkit==0.15.3
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.67.21
+tox==4.68.4
     # via -r requirements/test.txt
 typing-extensions==4.16.0
     # via
@@ -483,7 +483,7 @@ urllib3==1.26.20
     #   -r requirements/test.txt
     #   elasticsearch
     #   requests
-virtualenv==21.16.0
+virtualenv==21.17.5
     # via
     #   -r requirements/test.txt
     #   tox
