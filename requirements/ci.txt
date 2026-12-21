@@ -10,7 +10,7 @@ colorama==0.4.6
     # via tox
 distlib==0.4.5
     # via virtualenv
-filelock==4.5.3
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
@@ -20,23 +20,23 @@ packaging==26.4
     #   pyproject-api
     #   tox
     #   virtualenv
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   tox
     #   virtualenv
 pluggy==1.7.0
     # via tox
-pyproject-api==1.14.0
+pyproject-api==1.14.2
     # via tox
-python-discovery==1.9.12
+python-discovery==1.9.15
     # via
     #   tox
     #   virtualenv
 tomli-w==1.2.0
     # via tox
-tox==4.68.4
+tox==4.71.1
     # via -r requirements/ci.in
 typing-extensions==4.16.0
     # via tox
-virtualenv==21.17.5
+virtualenv==21.19.0
     # via tox
