@@ -47,7 +47,7 @@ cffi==2.1.1
     #   -r requirements/test.txt
     #   cryptography
     #   pynacl
-chardet==7.7.0
+chardet==7.8.0
     # via
     #   -r requirements/test.txt
     #   diff-cover
@@ -75,7 +75,7 @@ colorama==0.4.6
     # via
     #   -r requirements/test.txt
     #   tox
-coverage[toml]==7.18.0
+coverage[toml]==7.18.1
     # via
     #   -r requirements/test.txt
     #   pytest-cov
@@ -322,7 +322,7 @@ pydantic-core==2.50.5
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   pydantic
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   -r requirements/test.txt
     #   diff-cover
@@ -377,12 +377,12 @@ python-dateutil==4.0.0
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   elasticsearch-dsl
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via
     #   -r requirements/test.txt
     #   tox
     #   virtualenv
-python-slugify==9.2.1
+python-slugify==10.0.1
     # via
     #   -r requirements/test.txt
     #   code-annotations
@@ -405,7 +405,7 @@ requests==2.34.2
     #   -r requirements/test.txt
     #   edx-drf-extensions
     #   meilisearch
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt

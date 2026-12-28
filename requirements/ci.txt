@@ -28,7 +28,7 @@ pluggy==1.7.0
     # via tox
 pyproject-api==1.14.2
     # via tox
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
